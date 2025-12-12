@@ -1,0 +1,176 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #6A11CB, #2575FC);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ---------- HEADER ---------- */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    opacity: 0.8;
+}
+
+/* ---------- PRODUCT SECTION ---------- */
+.products-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background: white;
+    color: #222;
+    width: 280px;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    transition: transform .3s, box-shadow .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.product-card h3 {
+    margin: 15px 0 8px;
+    font-size: 1.5rem;
+}
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;  /* Allows wrapping on smaller screens */
+}
+
+.product-card {
+    width: 250px;             /* Set equal card width */
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.product-card img {
+    width: 100%;              /* Ensures equal image size */
+    height: 200px;            /* Forces same height */
+    object-fit: cover;        /* Crops image nicely */
+    border-radius: 8px;
+}
+
+
+.price {
+    font-size: 1.3rem;
+    color: #FF5733;
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    border: none;
+    background: linear-gradient(45deg, #FF512F, #DD2476);
+    color: white;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* ---------- CART SECTION ---------- */
+.cart-section {
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    color: #222;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+#cart-items {
+    list-style: none;
+    margin-top: 20px;
+}
+
+#cart-items li {
+    background: #eee;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 500;
+}
+
+.total {
+    font-size: 1.5rem;
+    margin-top: 20px;
+    color: #FF5733;
+    font-weight: bold;
+}
+
+.checkout-btn {
+    margin-top: 20px;
+    background: linear-gradient(45deg, #36D1DC, #5B86E5);
+    font-size: 1.2rem;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    text-align: center;
+    margin: 25px;
+    opacity: 0.85;
+}
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
